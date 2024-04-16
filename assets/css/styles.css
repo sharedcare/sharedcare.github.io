@@ -320,6 +320,8 @@ img {
   row-gap: 2rem;
 }
 .work__img {
+  align-content: center;
+  aspect-ratio: 3 / 2;
   box-shadow: 0px 4px 25px rgba(14, 36, 49, 0.15);
   border-radius: 0.5rem;
   overflow: hidden;
